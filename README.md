@@ -14,5 +14,16 @@ A modular Python CLI tool that fetches 5-day weather forecasts and hourly air qu
 ## Setup & Run
 1. Clone the repository and open the folder:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/weather-aqi-analyser.git
+   git clone [https://github.com/](https://github.com/)<LohitMaturi/weather-aqi-analyser.git
    cd weather-aqi-analyser
+   ```
+2. Create and activate a virtual environment:
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   ```
+3. Install dependencies and run the pipeline:
+   ```powershell
+   pip install -r requirements.txt
+   python main.py
+   ```
